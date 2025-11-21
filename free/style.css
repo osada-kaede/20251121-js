@@ -1,0 +1,33 @@
+@charset "utf-8";
+
+button{
+    margin-bottom: 1rem;
+}
+
+.s1-button-js,
+.s2-button-js,
+.s3-button-js{
+    padding: 5rem 5rem;
+    font-size: rem;
+    border: none;
+    border-radius: 8px;
+    color: #fff;
+    background-color: #05b;
+    box-shadow: 0 4px 8px rgba(0,0,0,.3);
+    cursor: pointer;
+    transition: translate 0.2s ease, box-shadow 0.2s ease;
+}
+
+.s1-button-js:hover,
+.s2-button-js:hover,
+.s3-button-js:hover{
+    translate: 0 2px;
+    box-shadow: 0 2px 4px rgba(0,0,0,.3);
+}
+
+.s1-button-js.s1d,
+.s2-button-js.s1d,
+.s3-button-js.s1d {
+  background: #037;
+  box-shadow: 0 1px 2px rgba(0,0,0,0.3);
+}
